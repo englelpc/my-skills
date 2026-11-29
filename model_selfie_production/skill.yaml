@@ -1,0 +1,5 @@
+name: "model_selfie_production"
+title: "给用户制作模特自拍"
+description: "按定版锚点为用户生成模特自拍：同一场景同出真人质感版与美颜滤镜版双套，交付前放大核查胡青，适用于他做个人IP内容时。"
+category: "Media and creation"
+include_in_prompt: true
