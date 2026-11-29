@@ -1,0 +1,5 @@
+name: model_selfie_pretty
+title: 模特自拍 · 好看版（门面线）
+description: 为用户鹏鹏生成好看优先的 AI 模特自拍：精致度拉满的明星感成图，用于封面、宣传、头像。自包含可移植，任何支持 SKILL.md 的 AI 读完即可执行；与 model_selfie_production（像本人版）共用同一张脸与妆发标准。
+version: 1.0.0
+created: 2026-11-29
