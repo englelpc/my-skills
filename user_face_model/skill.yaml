@@ -1,0 +1,5 @@
+name: "user_face_model"
+title: "用用户的脸模生成帅哥写真"
+description: "用用户本人已确认的脸模参考照片生成或改造他的写真照片，保住相似度并提升发型、穿搭和氛围，适用于他做个人IP内容时。"
+category: "Media and creation"
+include_in_prompt: true
